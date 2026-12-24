@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
+  "versionCode": 2,
+  "versionName": "0.1.1",
   "url": "https://github.com/PotatoRecomp/Burnout-3-Takedown-Android/releases/latest",
   "notes": {
-    "en": "First release.",
-    "id": "Rilis pertama."
+    "en": "Fixed missing car reflections, and the game can now be loaded from an SD card.",
+    "id": "Memperbaiki pantulan mobil yang hilang, dan game sekarang bisa dimuat dari SD card."
   }
 }
