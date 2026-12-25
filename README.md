@@ -49,10 +49,19 @@ To update, install the new APK over the old one. Uninstalling first can delete y
   - Disable the crash camera.
   - Speed in km/h or mph.
   - Distance to rivals and AI driver names.
+- **Custom music**: your own songs in races, with next and previous track.
 - **Skips**: intros and movies.
 - **Cheats**: unlock all events and all cars.
 - **Saves**: savedata export and import.
 - **Mods**: install and remove `.zip` mods from the app.
+
+## Custom music
+
+1. Copy your songs into the `music` folder inside your game folder, usually `/storage/emulated/0/B3T/music/`. MP3, M4A, AAC, OGG, OPUS, FLAC and WAV files work.
+2. Name the files `Title - Artist` to show both in the game.
+3. Start a race. R1 plays the next song, L1 the previous one.
+
+The song list and volume are in the **Audio** tab. Custom music does not play in menus, Crash events or split screen.
 
 ## Installing mods
 
